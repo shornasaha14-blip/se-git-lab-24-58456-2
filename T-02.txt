@@ -1,0 +1,7 @@
+Serial: T-02
+User Story:
+As a Staff member, I want to search for graves using
+Grave ID, section, or status so that I can find specific
+grave information easily.
+Acceptance Criteria:
+1. Matching grave records are displayed.
