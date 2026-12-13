@@ -1,0 +1,7 @@
+Serial: T-01
+User Story:
+As a Staff member, I want to log in using my username
+and password so that I can securely access the system.
+Acceptance Criteria:
+1. Staff login is verified.
+2. The staff dashboard is displayed.
